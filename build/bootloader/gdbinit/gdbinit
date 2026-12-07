@@ -1,0 +1,2 @@
+source /Users/mirkofebbo/Documents/code/ESP-IDF/esp-idf/examples/peripherals/mcpwm/mcpwm_servo_control/build/bootloader/gdbinit/symbols
+source /Users/mirkofebbo/Documents/code/ESP-IDF/esp-idf/examples/peripherals/mcpwm/mcpwm_servo_control/build/bootloader/gdbinit/connect

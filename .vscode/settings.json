@@ -1,0 +1,18 @@
+{
+    "idf.currentSetup": "/Users/mirkofebbo/.espressif/v6.1.1/esp-idf",
+    "idf.openOcdConfigs": [
+        "board/esp32c6-builtin.cfg"
+    ],
+    "idf.customExtraVars": {
+        "OPENOCD_USB_ADAPTER_LOCATION": "3-1",
+        "IDF_TARGET": "esp32c6"
+    },
+    "clangd.path": "/Users/mirkofebbo/.espressif/tools/esp-clangd/esp-21.1.3_20260408/esp-clangd/bin/clangd",
+    "clangd.arguments": [
+      "--background-index",
+      "--query-driver=**",
+      "--compile-commands-dir=/Users/mirkofebbo/Documents/code/ESP-IDF/esp-idf/examples/peripherals/mcpwm/mcpwm_servo_control/build"
+    ],
+    "idf.port": "/dev/tty.usbmodem3101",
+    "idf.flashType": "UART"
+}
